@@ -30,3 +30,7 @@ images:
 
   - source: docker.io/apacherocketmq/rocketmq-dashboard
     tags: ["2.1.0"]
+  - source: docker.io/library/mariadb
+    tags: ["10.8.2"]
+  - source: docker.io/eipwork/kuboard
+    tags: ["v4-20261127"]
