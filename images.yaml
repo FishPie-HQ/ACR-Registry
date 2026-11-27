@@ -33,4 +33,4 @@ images:
   - source: docker.io/library/mariadb
     tags: ["10.8.2"]
   - source: docker.io/eipwork/kuboard
-    tags: ["v4-20261127"]
+    tags: ["v4"]
