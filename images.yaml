@@ -28,5 +28,5 @@ images:
 #    platforms: [linux/amd64, linux/arm64]   # 用来验证多架构同步路径
 
 
-  - source: docker.io/rockylinux
-    tags: ["9"]
+  - source: docker.io/apache/rocketmq
+    tags: ["5.5.0"]
