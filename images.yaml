@@ -28,9 +28,9 @@ images:
 #    platforms: [linux/amd64, linux/arm64]   # 用来验证多架构同步路径
 
 
-  - source: docker.io/apacherocketmq/rocketmq-dashboard
-    tags: ["2.1.0"]
-  - source: docker.io/library/mariadb
-    tags: ["10.8.2"]
-  - source: docker.io/eipwork/kuboard
-    tags: ["v4"]
+  - source: docker.io/victoriametrics/victoria-logs
+    tags: ["v1.54.0"]
+  - source: docker.io/timberio/vector
+    tags: ["0.62.0-distroless-libc"]
+  - source: docker.io/otel/opentelemetry-collector
+    tags: ["0.165.0"]
