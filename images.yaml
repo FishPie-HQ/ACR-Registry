@@ -28,9 +28,7 @@ images:
 #    platforms: [linux/amd64, linux/arm64]   # 用来验证多架构同步路径
 
 
-  - source: docker.io/victoriametrics/victoria-logs
-    tags: ["v1.54.0"]
-  - source: docker.io/timberio/vector
-    tags: ["0.62.0-distroless-libc"]
-  - source: docker.io/otel/opentelemetry-collector
-    tags: ["0.165.0"]
+  - source: mcr.microsoft.com/dotnet/sdk
+    tags: ["6.0"]
+  - source: mcr.microsoft.com/dotnet/aspnet
+    tags: ["6.0"]
