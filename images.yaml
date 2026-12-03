@@ -30,5 +30,5 @@ images:
 
   - source: gcr.io/kaniko-project/executor
     tags: ["v1.23.2-debug"]
-  - source: alpine/k8s
+  - source: docker.io/alpine/k8s
     tags: ["1.30.4"]
