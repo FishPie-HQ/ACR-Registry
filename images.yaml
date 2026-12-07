@@ -27,8 +27,7 @@ images:
 #    tags: ["v1.52.0"]
 #    platforms: [linux/amd64, linux/arm64]   # 用来验证多架构同步路径
 
-
-  - source: gcr.io/kaniko-project/executor
-    tags: ["v1.23.2-debug"]
+  - source: docker.io/library/eclipse-temurin
+    tags: ["21-jre"]
   - source: docker.io/alpine/k8s
-    tags: ["1.30.4"]
+    tags: ["1.37.3"]
