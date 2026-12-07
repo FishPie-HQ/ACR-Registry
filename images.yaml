@@ -27,7 +27,5 @@ images:
 #    tags: ["v1.52.0"]
 #    platforms: [linux/amd64, linux/arm64]   # 用来验证多架构同步路径
 
-  - source: docker.io/library/eclipse-temurin
-    tags: ["21-jre"]
-  - source: docker.io/alpine/k8s
-    tags: ["1.37.3"]
+  - source: docker.io/library/docker
+    tags: ["28-dind"]
