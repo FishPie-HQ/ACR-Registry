@@ -27,5 +27,7 @@ images:
 #    tags: ["v1.52.0"]
 #    platforms: [linux/amd64, linux/arm64]   # 用来验证多架构同步路径
 
-  - source: docker.io/library/docker
-    tags: ["28-dind"]
+  - source: docker.io/timberio/vector
+    tags: ["0.62.0-distroless-libc"]
+  - source: docker.io/otel/opentelemetry-collector-k8s
+    tags: ["0.165.0"]
